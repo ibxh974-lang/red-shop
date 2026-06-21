@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RedShop",
+  "description": "RedShop is an advanced, premium shopping aggregator prototype featuring global price comparison, rich crimson-gold branding, multi-currency support, dual-language Arabic and English localization, dark mode, interactive analytics, and customizable alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

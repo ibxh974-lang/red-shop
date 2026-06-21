@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght=600;800&family=Playfair+Display:ital,wght=0,600;0,800;1,600&family=Inter:wght=400;500;600;700;900&family=JetBrains+Mono:wght=400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: var(--brand-color); /* Premium Sky Blue / Celeste */
+  --color-brand-hover: var(--brand-color-hover);
+  --color-gold: var(--gold-color);
+  --color-gold-hover: var(--gold-color-hover);
+  --color-navy: var(--gold-color);
+  --font-serif: "Playfair Display", serif;
+  --font-display: "Cinzel", serif;
+}
+
+:root {
+  --brand-color: #0284C7; /* Beautiful Calm Sky Blue Accent */
+  --brand-color-hover: #0369A1;
+  --gold-color: #0369A1;
+  --gold-color-hover: #075985;
+  --navy-color: #0C4A6E;
+}
+
+.dark {
+  --brand-color: #0284C7;
+  --brand-color-hover: #0369A1;
+  --gold-color: #0369A1;
+  --gold-color-hover: #075985;
+  --navy-color: #0C4A6E;
+}
+
+/* --- Sky Blue Leaning Towards White Theme (سماوي مائل للأبيض) --- */
+
+/* Force all background container layers to a premium, soft, calming white-leaning sky blue background */
+html,
+body,
+#root,
+#applet-main-container,
+.bg-slate-50,
+.bg-slate-950,
+.bg-white,
+.dark \:bg-slate-950,
+.dark \:bg-slate-900,
+.bg-slate-100,
+.bg-slate-200,
+#settings-screen-container,
+#app-navigation-shell {
+  background-color: #ECF7FD !important; /* Beautiful soft sky blue leaning towards white */
+}
+
+/* 
+ * PREMIUM SERENE GLASSMORPHISM FOR LAYERS & CONTAINER CARDS
+ * Quiet, elegant high-contrast white frost cards that sit beautifully on the sky-blue background.
+ */
+.bg-white\/80,
+.bg-slate-900\/80,
+.bg-white\/95,
+.bg-slate-900\/95,
+.bg-white\/60,
+.bg-slate-900\/60,
+.bg-slate-50\/50,
+.bg-slate-950\/40,
+.bg-slate-950\/65,
+#alerts-manager-widget,
+#data-backups-widget,
+#integrations-services-widget,
+#miniature-categories-explorer,
+.border-slate-200\/50,
+.dark \:border-slate-800\/80,
+.border-slate-200\/60,
+.dark \:border-slate-800\/40,
+.bg-gradient-to-br,
+#tab-admin-view div,
+#main-top-search-bar {
+  background-color: rgba(255, 255, 255, 0.85) !important; /* Elegant white frost card */
+  backdrop-filter: blur(25px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(25px) saturate(180%) !important;
+  border: 1px solid rgba(2, 132, 199, 0.15) !important; /* Soft sky blue border line */
+  box-shadow: 0 10px 30px rgba(12, 74, 110, 0.05) !important;
+  background-image: none !important;
+}
+
+/* Specific styling for navigation and interactive cards with white outlines */
+#smartshop-bottom-nav {
+  background-color: rgba(255, 255, 255, 0.95) !important; /* High contrast white-sky frost */
+  backdrop-filter: blur(25px) saturate(170%) !important;
+  -webkit-backdrop-filter: blur(25px) saturate(170%) !important;
+  border: 1.5px solid rgba(2, 132, 199, 0.2) !important;
+  box-shadow: 0 12px 40px rgba(12, 74, 110, 0.08) !important;
+}
+
+[id^="product-card-"] {
+  background-color: #ECF7FD !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none !important; /* Kept borderless as requested by user */
+  box-shadow: none !important;
+  border-radius: 1rem !important;
+}
+
+[id^="product-card-"] > div {
+  background-color: #ECF7FD !important;
+  border: none !important;
+}
+
+[id^="product-card-"] div,
+[id^="product-card-"] * {
+  border: none !important;
+}
+
+#tab-shopping-view {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+#modern-search-panel,
+#main-top-search-bar,
+#miniature-categories-explorer {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+#search-query-bar {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* 
+ * ALL WRITING NOW TURNED TO PREMIUM ACCESSIBLE DEEP SKY BLUE (#0284C7)
+ * High Contrast and flawless readability against the very bright white-blue cards and background.
+ */
+h1, h2, h3, h4, h5, h6,
+.font-extrabold,
+.font-black,
+.text-slate-900,
+strong,
+th,
+input:focus,
+select:focus,
+[id^="product-title-txt-"],
+[id^="product-price-"] {
+  color: #0284C7 !important; /* Perfect beautiful sky blue color */
+  text-shadow: none !important;
+}
+
+body,
+p, li, td, label,
+span,
+.text-slate-800,
+.text-slate-700,
+.text-slate-600,
+.text-slate-500,
+.text-slate-400,
+.text-slate-350,
+.text-slate-300,
+.text-slate-200,
+.text-slate-100,
+#settings-screen-container span,
+#main-top-search-bar span,
+p.text-xs,
+span.text-xs,
+input, select, textarea {
+  color: #0284C7 !important; /* Perfect beautiful sky blue color */
+  text-shadow: none !important;
+}
+
+/* Active solid badges or prominent brand buttons keep readable light texts inside them */
+.bg-brand *,
+.bg-gold *,
+button.bg-brandId,
+button.bg-brand,
+button.bg-brand span,
+button.bg-brand-hover,
+div.bg-gold,
+span.bg-brand,
+span.bg-gold,
+#smartshop-bottom-nav span.text-white,
+.text-white {
+  color: #ffffff !important;
+}
+
+/* Beautiful sky blue interactive buttons with bright white text */
+.bg-gold, .bg-teal-600, .bg-indigo-600, .bg-blue-600, .bg-slate-950 {
+  background-color: #0284C7 !important; /* Vibrant high-end sky action button */
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.text-white, .text-slate-50 {
+  color: #ffffff !important;
+}
+
+/* Status details look bright white or custom light gold accents */
+.fill-gold, .stroke-gold, .text-gold {
+  fill: #0284C7 !important;
+  stroke: #0284C7 !important;
+  color: #0284C7 !important;
+}
+
+/* Inputs, textareas, and selectors adjustments with soft cozy border styles */
+input, select, textarea {
+  border: 1.5px solid rgba(2, 132, 199, 0.25) !important;
+  background-color: #ffffff !important; /* Clean white input backgrounds */
+  color: #0284C7 !important;
+}
+
+input::placeholder {
+  color: rgba(2, 132, 199, 0.6) !important;
+}
+
+/* Soft contours matching the theme */
+div, button, input, select, section, nav, a {
+  border-color: rgba(2, 132, 199, 0.15) !important;
+}
+
+/* All Lucide/UI icons adapt to blue sky graphic for supreme consistency */
+svg {
+  stroke: #0284C7 !important;
+}
+
+/* White color overrides for SVGs inside high-contrast solid backgrounds */
+.bg-brand svg, 
+.bg-brand-hover svg, 
+.bg-gold svg, 
+.bg-gold-hover svg,
+.text-white svg {
+  stroke: #ffffff !important;
+}
+
+/* 
+ * TURQUOISE TO DARK GRAPHITE / EXQUISITE BLUE TYPOGRAPHY CONVERSION
+ * Translates existing accent text references to highly legible sky actions or elegant deep slate
+ */
+.text-brand,
+.text-brand-hover,
+.text-teal-300,
+.text-teal-400,
+.text-teal-500,
+.text-teal-600,
+.text-cyan-300,
+.text-cyan-400,
+.text-cyan-500,
+.text-cyan-600,
+[class*="text-teal"],
+[class*="text-cyan"] {
+  color: #0284C7 !important; /* Beautiful sky contrast */
+}
+
+/* Accent icons match the sky color highlights */
+svg.text-brand,
+svg.text-teal-300,
+svg.text-teal-400,
+svg.text-teal-500,
+svg.text-cyan-400,
+svg.text-cyan-500,
+svg[class*="text-teal"],
+svg[class*="text-cyan"] {
+  stroke: #0284C7 !important;
+}
